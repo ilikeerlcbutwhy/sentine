@@ -1,9 +1,9 @@
-# Sentinel
+# Sentine
 
-Welcome to Sentinel's Repo, I know there is nothing here, but the files are private!
+Welcome to Sentine's Repo, I know there is nothing here, but the files are private!
 
-This is about Sentinel!
+This is about Sentine!
 
-**Sentinel is a Security bot made for discord servers only!**
+**Sentine is a Security bot made for discord servers only!**
 
 Get the bot at the website!
