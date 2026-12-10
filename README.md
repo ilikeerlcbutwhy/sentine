@@ -6,4 +6,4 @@ This is about Sentine!
 
 **Sentine is a Security bot made for discord servers only!**
 
-Get the bot at the website!
+Get the bot at the [website!](https://sentine.pages.dev)
